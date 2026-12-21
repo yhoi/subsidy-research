@@ -442,8 +442,7 @@
       "relevance": "中",
       "relevance_reason": "県内に事業所を持つ中小企業なら申請主体になれる。県外の開発・事業開発人材を正規雇用または副業・兼業で活用する計画がある場合に、紹介手数料・報酬・交通費を補助で賄える。拠点経由の採用・活用が要件のため、既存の採用ルートでは対象外",
       "status": "公募中（随時・予算到達次第終了）",
-      "category": "福島県",
-      "new_this_survey": true
+      "category": "福島県"
     },
     {
       "id": "fukushima-pv-recycle-2026",
@@ -460,8 +459,7 @@
       "relevance": "低",
       "relevance_reason": "県内で使用済太陽光パネルを廃棄する事業者であれば業種を問わず対象になり得るが、用途がパネルのリサイクル処理委託に限られる",
       "status": "公募中（予算到達次第終了）",
-      "category": "福島県",
-      "new_this_survey": true
+      "category": "福島県"
     },
     {
       "id": "fukushima-honsha-iten-2026",
@@ -478,8 +476,7 @@
       "relevance": "中",
       "relevance_reason": "県内に事業所を有する中小企業も拡充型として対象となり、情報サービス・研究開発部門の施設も含まれる。一方、中小企業でも投下固定資産額1,000万円以上と常時雇用者1人以上の増加が要件で、土地代・建替費用は対象外",
       "status": "公募中（先着順・予算到達次第終了）",
-      "category": "福島県",
-      "new_this_survey": true
+      "category": "福島県"
     },
     {
       "id": "fukushima-kigyonai-kosodate",
@@ -496,8 +493,7 @@
       "relevance": "低",
       "relevance_reason": "県内に事業所を有する企業であれば対象になるが、用途が従業員向けの子育て支援施設の整備に限られる",
       "status": "公募中（随時・要事前相談）",
-      "category": "福島県",
-      "new_this_survey": true
+      "category": "福島県"
     },
     {
       "id": "fukushima-kanko-promo-2026",
@@ -514,8 +510,7 @@
       "relevance": "低",
       "relevance_reason": "事業者も推進委員会に入会すれば申請主体になり得るが、対象は県への誘客活動の交通費・宿泊費に限られ、物販目的の出展や視察・市場調査・学会は対象外。補助額も小さい",
       "status": "公募中（予算の範囲内）",
-      "category": "福島県",
-      "new_this_survey": true
+      "category": "福島県"
     }
   ],
   "notes": [
